@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.dump
+*.sqlite3
+submission/
+.serena/
+__pycache__/

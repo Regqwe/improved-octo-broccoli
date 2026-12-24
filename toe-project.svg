@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="3015" viewBox="0 0 2160 3015" role="img" aria-labelledby="title about" lang="ru">
+<title id="title">ТОЭ • архитектура прототипа для исследования внимания</title>
+<desc id="about">Предмет и контекст темы, выбор модели теста, три контура проекта, датасет и отдельные оценки преподавателю.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 14 14" markerWidth="8" markerHeight="8" refX="12" refY="7" orient="auto-start-reverse">
+    <path d="M2 2L11 7L2 12" fill="none" stroke="#43877b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #142d2c; }
+    .hero { font-weight: 750; font-size: 78px; letter-spacing: -1.6px; }
+    .dek { font-size: 34px; fill: #385652; }
+    .section { font-weight: 740; font-size: 40px; letter-spacing: -.4px; }
+    .card { font-weight: 700; font-size: 30px; }
+    .body, .bold { font-size: 26px; }
+    .bold { font-weight: 700; }
+    .small, .light { font-size: 23px; fill: #3e5752; }
+    .label { font-weight: 730; font-size: 20px; letter-spacing: 1.1px; fill: #316961; }
+    .white { font-size: 26px; font-weight: 700; fill: #fff; }
+    .light { fill: #dbefe8; }
+    .note { font-size: 22px; fill: #61533d; }
+    .pipe, .both, .stem { fill: none; stroke: #43877b; stroke-width: 3; }
+    .pipe, .both { marker-end: url(#arrow); }
+    .both { marker-start: url(#arrow); }
+    .divider { stroke: #ccdbd4; stroke-width: 2; }
+  </style>
+</defs>
+<rect x="0" y="0" width="2160" height="3015" rx="0" fill="#f6f8f3" stroke="none" stroke-width="2"/>
+<rect x="64" y="52" width="35" height="6" rx="3" fill="#43877b" stroke="none" stroke-width="2"/>
+<text x="113" y="63" class="label" text-anchor="start">ТОЭ / ПРОЕКТ ПАЙПЛАЙНА</text>
+<text x="64" y="150" class="hero" text-anchor="start">Исследовательский прототип по ТОЭ</text>
+<text x="68" y="210" class="dek" text-anchor="start">Как использование ИИ связано с вниманием студента во время работы</text>
+<rect x="64" y="256" width="2032" height="124" rx="15" fill="#193e39" stroke="none" stroke-width="2"/>
+<text x="91" y="303" class="white" text-anchor="start">Одна работа студента</text>
+<text x="91" y="342" class="light" text-anchor="start">Тест предъявляет вопросы и записывает ход прохождения.</text>
+<path d="M1034 284V352" class="divider"/>
+<text x="1063" y="303" class="white" text-anchor="start">Два результата проекта</text>
+<text x="1063" y="342" class="light" text-anchor="start">Датасет для исследования и отчёт по студенту для преподавателя.</text>
+<path d="M64 421H2096" class="divider"/>
+<text x="64" y="480" class="section" text-anchor="start">От предмета до модели теста</text>
+<text x="68" y="519" class="small" text-anchor="start">Учебный план связывает лекции, практики и лабы с группами и вариантами. Тест получает контекст конкретной темы.</text>
+<rect x="64" y="542" width="648" height="275" rx="15" fill="#fff" stroke="#dce5e0" stroke-width="2"/>
+<text x="90" y="579" class="label" text-anchor="start">УЧЕБНЫЙ МАТЕРИАЛ</text>
+<text x="90" y="625" class="card" text-anchor="start">Предмет, лекции и темы</text>
+<text x="90" y="667" class="bold" text-anchor="start">Предмет → лекции → дерево тем</text>
+<text x="90" y="700" class="small" text-anchor="start">Название и описание темы.</text>
+<text x="90" y="729" class="small" text-anchor="start">Определения, вложенные темы, источники.</text>
+<text x="90" y="770" class="small" text-anchor="start">Преподаватель связывает тему с работой.</text>
+<rect x="756" y="542" width="648" height="275" rx="15" fill="#fff" stroke="#dce5e0" stroke-width="2"/>
+<text x="782" y="579" class="label" text-anchor="start">ВХОД ДЛЯ ВОПРОСОВ</text>
+<text x="782" y="625" class="card" text-anchor="start">Расширение темы</text>
+<text x="782" y="667" class="bold" text-anchor="start">Версия и срез учебного контекста</text>
+<text x="782" y="700" class="small" text-anchor="start">Определения, обозначения, ограничения</text>
+<text x="782" y="729" class="small" text-anchor="start">и параметры для генерации и проверки.</text>
+<text x="782" y="770" class="small" text-anchor="start">Контекст ученика при подготовке опционален.</text>
+<rect x="1448" y="542" width="648" height="275" rx="15" fill="#fff" stroke="#dce5e0" stroke-width="2"/>
+<text x="1474" y="579" class="label" text-anchor="start">КАТАЛОГ ИЗ ПЯТИ–ШЕСТИ ТИПОВ</text>
+<text x="1474" y="625" class="card" text-anchor="start">Выбор модели теста</text>
+<text x="1474" y="667" class="bold" text-anchor="start">Преподаватель или Decision</text>
+<text x="1474" y="700" class="small" text-anchor="start">Вручную либо по теме, цели и кандидатам.</text>
+<text x="1474" y="729" class="small" text-anchor="start">Сохранить ID профиля и причину выбора.</text>
+<text x="1474" y="770" class="small" text-anchor="start">Профиль задаёт вопрос, формат и проверку.</text>
+<path d="M720 671H747" class="pipe"/>
+<path d="M1412 671H1439" class="pipe"/>
+<path d="M1765 819V842H1080V873" class="pipe"/>
+<path d="M64 874H2096" class="divider"/>
+<text x="64" y="933" class="section" text-anchor="start">Три контура проекта</text>
+<text x="68" y="972" class="small" text-anchor="start">Один лёгкий backend вызывает две библиотеки. Общие версии и идентификаторы связывают интерфейс, результаты и события.</text>
+<rect x="64" y="996" width="648" height="487" rx="15" fill="#fff" stroke="#dce5e0" stroke-width="2"/>
+<text x="90" y="1033" class="label" text-anchor="start">КОНТУР 1</text>
+<text x="90" y="1079" class="card" text-anchor="start">GUI и лёгкий backend</text>
+<text x="90" y="1121" class="bold" text-anchor="start">Преподаватель / репетитор</text>
+<text x="90" y="1154" class="small" text-anchor="start">Настройка темы, профиля и варианта.</text>
+<text x="90" y="1183" class="small" text-anchor="start">Прохождения, разбор вопроса и отчёт.</text>
+<text x="90" y="1225" class="bold" text-anchor="start">Студент</text>
+<text x="90" y="1258" class="small" text-anchor="start">Работа → вопрос → ввод или шаги → сдача.</text>
+<text x="90" y="1287" class="small" text-anchor="start">Режим ИИ и условия наблюдения видны.</text>
+<text x="90" y="1329" class="bold" text-anchor="start">Backend</text>
+<text x="90" y="1362" class="small" text-anchor="start">Публикация версий, сессии, права доступа.</text>
+<text x="90" y="1391" class="small" text-anchor="start">Передаёт входы библиотекам, хранит итоги.</text>
+<text x="90" y="1446" class="small" text-anchor="start">События сеанса идут в общий сборщик.</text>
+<rect x="756" y="996" width="648" height="487" rx="15" fill="#e9f3eb" stroke="#dce5e0" stroke-width="2"/>
+<text x="782" y="1033" class="label" text-anchor="start">КОНТУР 2</text>
+<text x="782" y="1079" class="card" text-anchor="start">Две отдельные библиотеки</text>
+<text x="782" y="1121" class="bold" text-anchor="start">Фреймворк тестирования</text>
+<text x="782" y="1154" class="small" text-anchor="start">Формирует вопрос и назначает метрики.</text>
+<text x="782" y="1183" class="small" text-anchor="start">Валидирует ввод → if / ветка варианта →</text>
+<text x="782" y="1212" class="small" text-anchor="start">вычисления и шаги → результат и трасса.</text>
+<text x="782" y="1260" class="bold" text-anchor="start">Обратный бенчмарк</text>
+<text x="782" y="1293" class="small" text-anchor="start">Тот же вопрос → выбранная модель ИИ →</text>
+<text x="782" y="1322" class="small" text-anchor="start">сравнение с эталоном → профиль ошибок.</text>
+<text x="782" y="1367" class="bold" text-anchor="start">Кандидаты для исследования</text>
+<text x="782" y="1400" class="small" text-anchor="start">Особенно интересны корректные задачи,</text>
+<text x="782" y="1429" class="small" text-anchor="start">на которых ИИ ошибается систематически.</text>
+<rect x="1448" y="996" width="648" height="487" rx="15" fill="#e9f3eb" stroke="#dce5e0" stroke-width="2"/>
+<text x="1474" y="1033" class="label" text-anchor="start">КОНТУР 3</text>
+<text x="1474" y="1079" class="card" text-anchor="start">Метрики и датасет</text>
+<text x="1474" y="1121" class="bold" text-anchor="start">Вход из интерфейса</text>
+<text x="1474" y="1154" class="small" text-anchor="start">Время ответа и до первого ввода, правки,</text>
+<text x="1474" y="1183" class="small" text-anchor="start">видимость, переключения, скролл, снимки.</text>
+<text x="1474" y="1225" class="bold" text-anchor="start">Вход из библиотек</text>
+<text x="1474" y="1258" class="small" text-anchor="start">Характеристики вопроса, ветка, ошибки,</text>
+<text x="1474" y="1287" class="small" text-anchor="start">оценка, ответы и сбои выбранной модели.</text>
+<text x="1474" y="1329" class="bold" text-anchor="start">Вход из исследования</text>
+<text x="1474" y="1362" class="small" text-anchor="start">Режим и известные случаи использования ИИ,</text>
+<text x="1474" y="1391" class="small" text-anchor="start">показатель внимания и разметка учителя.</text>
+<text x="1474" y="1446" class="small" text-anchor="start">Исходные события → признаки → выгрузка.</text>
+<path d="M720 1250H747" class="pipe"/>
+<path d="M1412 1250H1439" class="pipe"/>
+<path d="M64 1524H2096" class="divider"/>
+<text x="64" y="1583" class="section" text-anchor="start">Как связываются наблюдения</text>
+<text x="68" y="1622" class="small" text-anchor="start">События пишутся с момента открытия вопроса. После сдачи они соединяются с ответом, проверкой и прогонами ИИ.</text>
+<rect x="64" y="1647" width="2032" height="128" rx="15" fill="#193e39" stroke="none" stroke-width="2"/>
+<text x="92" y="1693" class="white" text-anchor="start">Версия теста · версия вопроса · вариант · сеанс · предъявление</text>
+<text x="92" y="1735" class="light" text-anchor="start">Ключи для времени, событий, снимков, ответа, результата проверки и независимой разметки.</text>
+<path d="M1080 1781V1809" class="pipe"/>
+<path d="M388 1781V1809" class="pipe"/>
+<path d="M1772 1781V1809" class="pipe"/>
+<rect x="64" y="1819" width="648" height="254" rx="15" fill="#fff" stroke="#dce5e0" stroke-width="2"/>
+<text x="90" y="1856" class="label" text-anchor="start">ИССЛЕДОВАТЕЛЬСКИЙ АНАЛИЗ</text>
+<text x="90" y="1902" class="card" text-anchor="start">Использование ИИ и внимание</text>
+<text x="90" y="1944" class="small" text-anchor="start">Сравнить режимы с известным доступом к ИИ.</text>
+<text x="90" y="1976" class="small" text-anchor="start">Заранее определить показатель внимания.</text>
+<text x="90" y="2008" class="small" text-anchor="start">Учитывать условия, тему и пропуски сбора.</text>
+<rect x="756" y="1819" width="648" height="254" rx="15" fill="#fff" stroke="#dce5e0" stroke-width="2"/>
+<text x="782" y="1856" class="label" text-anchor="start">ОЦЕНКА ДЛЯ ПРЕПОДАВАТЕЛЯ</text>
+<text x="782" y="1902" class="card" text-anchor="start">Понимание темы</text>
+<text x="782" y="1944" class="small" text-anchor="start">Какие критерии студент выполняет сам.</text>
+<text x="782" y="1976" class="small" text-anchor="start">Опора для проверки прогноза — новая</text>
+<text x="782" y="2008" class="small" text-anchor="start">самостоятельная работа и её рубрика.</text>
+<rect x="1448" y="1819" width="648" height="254" rx="15" fill="#fff" stroke="#dce5e0" stroke-width="2"/>
+<text x="1474" y="1856" class="label" text-anchor="start">ОЦЕНКА ДЛЯ ПРЕПОДАВАТЕЛЯ</text>
+<text x="1474" y="1902" class="card" text-anchor="start">Вероятность списывания</text>
+<text x="1474" y="1944" class="small" text-anchor="start">Подтверждённые случаи и правила работы.</text>
+<text x="1474" y="1976" class="small" text-anchor="start">Признаки из сессии и вопросов, совпадения</text>
+<text x="1474" y="2008" class="small" text-anchor="start">с характерными ошибками ИИ, неопределённость.</text>
+<path d="M64 2114H2096" class="divider"/>
+<text x="64" y="2173" class="section" text-anchor="start">Эскиз двух экранов</text>
+<text x="68" y="2212" class="small" text-anchor="start">В интерфейсе преподавателя настраивается работа. Интерфейс студента записывает события её прохождения.</text>
+<rect x="64" y="2241" width="996" height="377" rx="15" fill="#fff" stroke="#bdcfc7" stroke-width="2"/>
+<rect x="82" y="2259" width="960" height="49" rx="9" fill="#e7f1ea"/>
+<text x="102" y="2293" class="bold">ТОЭ / Преподаватель или репетитор</text>
+<text x="102" y="2346" class="bold">Настройка теста</text>
+<text x="368" y="2346" class="small">Прохождения</text>
+<text x="596" y="2346" class="small">Отчёт</text>
+<path d="M82 2368H1042" class="divider"/>
+<text x="102" y="2414" class="body">Тема и расширение темы</text>
+<text x="456" y="2414" class="body">Вариант работы</text>
+<rect x="102" y="2436" width="900" height="42" rx="8" fill="#f6f8f6" stroke="#dce5e0"/>
+<text x="116" y="2465" class="small">Выбор модели теста   ·   Вручную / Decision</text>
+<text x="102" y="2520" class="body">Режим использования ИИ и параметры наблюдения</text>
+<text x="102" y="2576" class="small">В отчёте: понимание темы · вероятность списывания · основания.</text>
+
+<rect x="1100" y="2241" width="996" height="377" rx="15" fill="#fff" stroke="#bdcfc7" stroke-width="2"/>
+<rect x="1118" y="2259" width="960" height="49" rx="9" fill="#e7f1ea"/>
+<text x="1138" y="2293" class="bold">ТОЭ / Студент</text>
+<text x="1138" y="2346" class="bold">Работа</text>
+<text x="1298" y="2346" class="small">Материалы темы</text>
+<text x="1574" y="2346" class="small">Условия сеанса</text>
+<path d="M1118 2368H2078" class="divider"/>
+<text x="1138" y="2414" class="body">Вариант и текущий вопрос</text>
+<rect x="1138" y="2436" width="900" height="42" rx="8" fill="#f6f8f6" stroke="#dce5e0"/>
+<text x="1152" y="2465" class="small">Ответ или поля для шагов расчёта</text>
+<rect x="1138" y="2496" width="179" height="47" rx="8" fill="#225b52"/>
+<text x="1227" y="2528" class="white" text-anchor="middle">Отправить</text>
+<text x="1138" y="2576" class="small">События привязаны к открытому вопросу и этому прохождению.</text>
+
+<g transform="translate(0 550)">
+<path d="M64 2114H2096" class="divider"/>
+<text x="64" y="2173" class="section" text-anchor="start">Что согласовать до реализации</text>
+<text x="68" y="2212" class="small" text-anchor="start">Типы тестов и Decision • критерий внимания • режимы использования ИИ • протокол снимков • роли в команде.</text>
+<rect x="64" y="2242" width="2032" height="144" rx="15" fill="#fff" stroke="#dce5e0" stroke-width="2"/>
+<text x="92" y="2284" class="card" text-anchor="start">Сервисы Яндекса</text>
+<text x="92" y="2321" class="small" text-anchor="start">Compute Cloud и PostgreSQL для приложения и записей · Object Storage для материалов и снимков · Яндекс ID для входа.</text>
+<text x="92" y="2354" class="small" text-anchor="start">Yandex AI Studio как кандидат для вызова моделей · Яндекс Метрика при согласованной роли в сборе событий.</text>
+<text x="66" y="2428" class="small" text-anchor="start">Роли на обсуждение: предмет и исследование · библиотеки · backend и датасет · GUI и сценарий показа.</text>
+</g>
+</svg>

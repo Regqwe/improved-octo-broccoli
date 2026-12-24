@@ -1,0 +1,80 @@
+services:
+  db:
+    image: postgres:16-bookworm
+    environment:
+      POSTGRES_USER: toe
+      POSTGRES_DB: toe
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-toe-local-only}
+    command: ["postgres", "-c", "timezone=UTC"]
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment: &backend_environment
+      POSTGRES_HOST: db
+      POSTGRES_USER: toe
+      POSTGRES_DB: toe
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-toe-local-only}
+      DATABASE_URL: ${DATABASE_URL:-}
+      TOE_DEMO: ${TOE_DEMO:-1}
+      TOE_COOKIE_SECURE: ${TOE_COOKIE_SECURE:-0}
+      TOE_TEACHER_LOGIN: ${TOE_TEACHER_LOGIN:-teacher}
+      TOE_TEACHER_PASSWORD: ${TOE_TEACHER_PASSWORD:-}
+      TOE_METRIKA_COUNTER_ID: ${TOE_METRIKA_COUNTER_ID:-}
+      TOE_DATALENS_EMBED_PRIVATE_KEY: ${TOE_DATALENS_EMBED_PRIVATE_KEY:-}
+      TOE_DATALENS_EMBED_PRIVATE_KEY_FILE: ${TOE_DATALENS_EMBED_PRIVATE_KEY_FILE:-}
+      TOE_DATALENS_EMBED_GROUP_KEY: ${TOE_DATALENS_EMBED_GROUP_KEY:-}
+      TOE_DATALENS_GROUP_EMBED_ID: ${TOE_DATALENS_GROUP_EMBED_ID:-}
+      TOE_DATALENS_STUDENT_EMBED_ID: ${TOE_DATALENS_STUDENT_EMBED_ID:-}
+      TOE_DATALENS_EMBED_BASE_URL: ${TOE_DATALENS_EMBED_BASE_URL:-https://datalens.ru/embeds/dash}
+      TOE_DATALENS_EMBED_TTL_SECONDS: ${TOE_DATALENS_EMBED_TTL_SECONDS:-600}
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "${TOE_WEB_BIND:-127.0.0.1}:${TOE_WEB_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/api/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  tests:
+    profiles: ["test"]
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      target: tests
+    environment:
+      <<: *backend_environment
+      TOE_TEST_POSTGRES: "1"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
